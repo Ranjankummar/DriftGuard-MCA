@@ -1,0 +1,41 @@
+{
+  "note": "Baseline model scored on synthetic scenario files to confirm the generator behaves as designed. Synthetic controlled data; not research findings.",
+  "model": "baseline_model.joblib",
+  "metrics": {
+    "reference": {
+      "accuracy": 0.8166666666666667,
+      "precision": 0.7969286515399879,
+      "recall": 0.7727360616712998,
+      "f1": 0.7824338401086512,
+      "roc_auc": 0.8844106897764987
+    },
+    "stable": {
+      "accuracy": 0.828,
+      "precision": 0.8003327744461965,
+      "recall": 0.7792980248549297,
+      "f1": 0.7883105582570574,
+      "roc_auc": 0.8793671257934417
+    },
+    "covariate_drift": {
+      "accuracy": 0.7835,
+      "precision": 0.7834501898919077,
+      "recall": 0.7833949011264255,
+      "f1": 0.7834176445593437,
+      "roc_auc": 0.868119886647241
+    },
+    "concept_drift": {
+      "accuracy": 0.7725,
+      "precision": 0.7612013631121675,
+      "recall": 0.729296875,
+      "f1": 0.7389491584839659,
+      "roc_auc": 0.8298752170138889
+    },
+    "covariate_and_concept_drift": {
+      "accuracy": 0.7385,
+      "precision": 0.7388757049095406,
+      "recall": 0.7414758022774327,
+      "f1": 0.7378834363130674,
+      "roc_auc": 0.8174555997670808
+    }
+  }
+}

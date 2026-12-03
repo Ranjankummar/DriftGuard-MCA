@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Node
+node_modules/
+frontend/dist/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Runtime data (user uploads, database, generated reports)
+storage/models/*
+storage/datasets/*
+storage/*.db
+reports/*
+!**/.gitkeep
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Downloaded real-world data cache and test coverage data
+data/real/
+.coverage
+htmlcov/

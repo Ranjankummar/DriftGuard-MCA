@@ -1,0 +1,623 @@
+{
+  "base_seed": 42,
+  "synthetic": true,
+  "files": [
+    {
+      "file": "sample/classification/development.csv",
+      "rows": 6000,
+      "columns": [
+        "age",
+        "annual_income",
+        "credit_score",
+        "debt_to_income",
+        "loan_amount",
+        "employment_type",
+        "region",
+        "default"
+      ],
+      "seed": 42,
+      "fingerprint": "7e4ad82a51151876",
+      "scenario": "stable"
+    },
+    {
+      "file": "sample/classification/new_stable.csv",
+      "rows": 2000,
+      "columns": [
+        "age",
+        "annual_income",
+        "credit_score",
+        "debt_to_income",
+        "loan_amount",
+        "employment_type",
+        "region",
+        "default"
+      ],
+      "seed": 143,
+      "fingerprint": "90e843ee213f82e5",
+      "scenario": "stable"
+    },
+    {
+      "file": "sample/classification/new_covariate_drift.csv",
+      "rows": 2000,
+      "columns": [
+        "age",
+        "annual_income",
+        "credit_score",
+        "debt_to_income",
+        "loan_amount",
+        "employment_type",
+        "region",
+        "default"
+      ],
+      "seed": 144,
+      "fingerprint": "2e8ea0b560492ba5",
+      "scenario": "covariate_drift"
+    },
+    {
+      "file": "sample/classification/new_covariate_drift_unlabeled.csv",
+      "rows": 2000,
+      "columns": [
+        "age",
+        "annual_income",
+        "credit_score",
+        "debt_to_income",
+        "loan_amount",
+        "employment_type",
+        "region"
+      ],
+      "seed": 144,
+      "fingerprint": "d576d20512528f51",
+      "scenario": "covariate_drift",
+      "note": "target removed to simulate missing labels"
+    },
+    {
+      "file": "sample/classification/new_concept_drift.csv",
+      "rows": 2000,
+      "columns": [
+        "age",
+        "annual_income",
+        "credit_score",
+        "debt_to_income",
+        "loan_amount",
+        "employment_type",
+        "region",
+        "default"
+      ],
+      "seed": 145,
+      "fingerprint": "4cc71ee2009523c0",
+      "scenario": "concept_drift"
+    },
+    {
+      "file": "sample/classification/new_covariate_and_concept_drift.csv",
+      "rows": 2000,
+      "columns": [
+        "age",
+        "annual_income",
+        "credit_score",
+        "debt_to_income",
+        "loan_amount",
+        "employment_type",
+        "region",
+        "default"
+      ],
+      "seed": 146,
+      "fingerprint": "bb9abd5053cda792",
+      "scenario": "covariate_and_concept_drift"
+    },
+    {
+      "file": "experiments/classification/stream_covariate_stable.csv",
+      "rows": 9000,
+      "columns": [
+        "window",
+        "age",
+        "annual_income",
+        "credit_score",
+        "debt_to_income",
+        "loan_amount",
+        "employment_type",
+        "region",
+        "default"
+      ],
+      "seed": 543,
+      "fingerprint": "7a20951cd875b808",
+      "stream_design": {
+        "kind": "covariate",
+        "pattern": "stable",
+        "n_windows": 30,
+        "window_size": 300
+      }
+    },
+    {
+      "file": "experiments/classification/stream_covariate_stable_truth.csv",
+      "rows": 30,
+      "columns": [
+        "window",
+        "drift_weight",
+        "is_drifted"
+      ],
+      "seed": 543,
+      "fingerprint": "d8a21d99c2d64513",
+      "stream_design": {
+        "kind": "covariate",
+        "pattern": "stable",
+        "n_windows": 30,
+        "window_size": 300
+      }
+    },
+    {
+      "file": "experiments/classification/stream_covariate_sudden.csv",
+      "rows": 9000,
+      "columns": [
+        "window",
+        "age",
+        "annual_income",
+        "credit_score",
+        "debt_to_income",
+        "loan_amount",
+        "employment_type",
+        "region",
+        "default"
+      ],
+      "seed": 544,
+      "fingerprint": "d567dccf0bfa4b53",
+      "stream_design": {
+        "kind": "covariate",
+        "pattern": "sudden",
+        "n_windows": 30,
+        "window_size": 300,
+        "start": 10
+      }
+    },
+    {
+      "file": "experiments/classification/stream_covariate_sudden_truth.csv",
+      "rows": 30,
+      "columns": [
+        "window",
+        "drift_weight",
+        "is_drifted"
+      ],
+      "seed": 544,
+      "fingerprint": "9db6fddeb938eeb7",
+      "stream_design": {
+        "kind": "covariate",
+        "pattern": "sudden",
+        "n_windows": 30,
+        "window_size": 300,
+        "start": 10
+      }
+    },
+    {
+      "file": "experiments/classification/stream_covariate_gradual.csv",
+      "rows": 9000,
+      "columns": [
+        "window",
+        "age",
+        "annual_income",
+        "credit_score",
+        "debt_to_income",
+        "loan_amount",
+        "employment_type",
+        "region",
+        "default"
+      ],
+      "seed": 545,
+      "fingerprint": "e882c6d2b5cca917",
+      "stream_design": {
+        "kind": "covariate",
+        "pattern": "gradual",
+        "n_windows": 30,
+        "window_size": 300,
+        "start": 10,
+        "transition": 8
+      }
+    },
+    {
+      "file": "experiments/classification/stream_covariate_gradual_truth.csv",
+      "rows": 30,
+      "columns": [
+        "window",
+        "drift_weight",
+        "is_drifted"
+      ],
+      "seed": 545,
+      "fingerprint": "0196202f24f8d406",
+      "stream_design": {
+        "kind": "covariate",
+        "pattern": "gradual",
+        "n_windows": 30,
+        "window_size": 300,
+        "start": 10,
+        "transition": 8
+      }
+    },
+    {
+      "file": "experiments/classification/stream_covariate_repeated.csv",
+      "rows": 9000,
+      "columns": [
+        "window",
+        "age",
+        "annual_income",
+        "credit_score",
+        "debt_to_income",
+        "loan_amount",
+        "employment_type",
+        "region",
+        "default"
+      ],
+      "seed": 546,
+      "fingerprint": "5bd1e54a8dee080a",
+      "stream_design": {
+        "kind": "covariate",
+        "pattern": "repeated",
+        "n_windows": 30,
+        "window_size": 300,
+        "start": 10,
+        "period": 5
+      }
+    },
+    {
+      "file": "experiments/classification/stream_covariate_repeated_truth.csv",
+      "rows": 30,
+      "columns": [
+        "window",
+        "drift_weight",
+        "is_drifted"
+      ],
+      "seed": 546,
+      "fingerprint": "fe8e57e97f3cf1d2",
+      "stream_design": {
+        "kind": "covariate",
+        "pattern": "repeated",
+        "n_windows": 30,
+        "window_size": 300,
+        "start": 10,
+        "period": 5
+      }
+    },
+    {
+      "file": "experiments/classification/stream_concept_sudden.csv",
+      "rows": 9000,
+      "columns": [
+        "window",
+        "age",
+        "annual_income",
+        "credit_score",
+        "debt_to_income",
+        "loan_amount",
+        "employment_type",
+        "region",
+        "default"
+      ],
+      "seed": 547,
+      "fingerprint": "aa2597aed3246b3c",
+      "stream_design": {
+        "kind": "concept",
+        "pattern": "sudden",
+        "n_windows": 30,
+        "window_size": 300,
+        "start": 10
+      }
+    },
+    {
+      "file": "experiments/classification/stream_concept_sudden_truth.csv",
+      "rows": 30,
+      "columns": [
+        "window",
+        "drift_weight",
+        "is_drifted"
+      ],
+      "seed": 547,
+      "fingerprint": "9db6fddeb938eeb7",
+      "stream_design": {
+        "kind": "concept",
+        "pattern": "sudden",
+        "n_windows": 30,
+        "window_size": 300,
+        "start": 10
+      }
+    },
+    {
+      "file": "sample/regression/development.csv",
+      "rows": 6000,
+      "columns": [
+        "temperature_c",
+        "humidity_pct",
+        "hour",
+        "occupancy",
+        "building_type",
+        "day_type",
+        "energy_kwh"
+      ],
+      "seed": 1042,
+      "fingerprint": "ab07cc6e09173ea4",
+      "scenario": "stable"
+    },
+    {
+      "file": "sample/regression/new_stable.csv",
+      "rows": 2000,
+      "columns": [
+        "temperature_c",
+        "humidity_pct",
+        "hour",
+        "occupancy",
+        "building_type",
+        "day_type",
+        "energy_kwh"
+      ],
+      "seed": 1143,
+      "fingerprint": "b0e38550d0e80bf1",
+      "scenario": "stable"
+    },
+    {
+      "file": "sample/regression/new_covariate_drift.csv",
+      "rows": 2000,
+      "columns": [
+        "temperature_c",
+        "humidity_pct",
+        "hour",
+        "occupancy",
+        "building_type",
+        "day_type",
+        "energy_kwh"
+      ],
+      "seed": 1144,
+      "fingerprint": "29325b78f6b2d76d",
+      "scenario": "covariate_drift"
+    },
+    {
+      "file": "sample/regression/new_covariate_drift_unlabeled.csv",
+      "rows": 2000,
+      "columns": [
+        "temperature_c",
+        "humidity_pct",
+        "hour",
+        "occupancy",
+        "building_type",
+        "day_type"
+      ],
+      "seed": 1144,
+      "fingerprint": "3b5ebec5a332c404",
+      "scenario": "covariate_drift",
+      "note": "target removed to simulate missing labels"
+    },
+    {
+      "file": "sample/regression/new_concept_drift.csv",
+      "rows": 2000,
+      "columns": [
+        "temperature_c",
+        "humidity_pct",
+        "hour",
+        "occupancy",
+        "building_type",
+        "day_type",
+        "energy_kwh"
+      ],
+      "seed": 1145,
+      "fingerprint": "5885429d5c12aa7e",
+      "scenario": "concept_drift"
+    },
+    {
+      "file": "sample/regression/new_covariate_and_concept_drift.csv",
+      "rows": 2000,
+      "columns": [
+        "temperature_c",
+        "humidity_pct",
+        "hour",
+        "occupancy",
+        "building_type",
+        "day_type",
+        "energy_kwh"
+      ],
+      "seed": 1146,
+      "fingerprint": "6fcca96748a103a6",
+      "scenario": "covariate_and_concept_drift"
+    },
+    {
+      "file": "experiments/regression/stream_covariate_stable.csv",
+      "rows": 9000,
+      "columns": [
+        "window",
+        "temperature_c",
+        "humidity_pct",
+        "hour",
+        "occupancy",
+        "building_type",
+        "day_type",
+        "energy_kwh"
+      ],
+      "seed": 1543,
+      "fingerprint": "ee21da7495ad19b7",
+      "stream_design": {
+        "kind": "covariate",
+        "pattern": "stable",
+        "n_windows": 30,
+        "window_size": 300
+      }
+    },
+    {
+      "file": "experiments/regression/stream_covariate_stable_truth.csv",
+      "rows": 30,
+      "columns": [
+        "window",
+        "drift_weight",
+        "is_drifted"
+      ],
+      "seed": 1543,
+      "fingerprint": "d8a21d99c2d64513",
+      "stream_design": {
+        "kind": "covariate",
+        "pattern": "stable",
+        "n_windows": 30,
+        "window_size": 300
+      }
+    },
+    {
+      "file": "experiments/regression/stream_covariate_sudden.csv",
+      "rows": 9000,
+      "columns": [
+        "window",
+        "temperature_c",
+        "humidity_pct",
+        "hour",
+        "occupancy",
+        "building_type",
+        "day_type",
+        "energy_kwh"
+      ],
+      "seed": 1544,
+      "fingerprint": "9e9500ae5133d395",
+      "stream_design": {
+        "kind": "covariate",
+        "pattern": "sudden",
+        "n_windows": 30,
+        "window_size": 300,
+        "start": 10
+      }
+    },
+    {
+      "file": "experiments/regression/stream_covariate_sudden_truth.csv",
+      "rows": 30,
+      "columns": [
+        "window",
+        "drift_weight",
+        "is_drifted"
+      ],
+      "seed": 1544,
+      "fingerprint": "9db6fddeb938eeb7",
+      "stream_design": {
+        "kind": "covariate",
+        "pattern": "sudden",
+        "n_windows": 30,
+        "window_size": 300,
+        "start": 10
+      }
+    },
+    {
+      "file": "experiments/regression/stream_covariate_gradual.csv",
+      "rows": 9000,
+      "columns": [
+        "window",
+        "temperature_c",
+        "humidity_pct",
+        "hour",
+        "occupancy",
+        "building_type",
+        "day_type",
+        "energy_kwh"
+      ],
+      "seed": 1545,
+      "fingerprint": "bfbe6f5edc952165",
+      "stream_design": {
+        "kind": "covariate",
+        "pattern": "gradual",
+        "n_windows": 30,
+        "window_size": 300,
+        "start": 10,
+        "transition": 8
+      }
+    },
+    {
+      "file": "experiments/regression/stream_covariate_gradual_truth.csv",
+      "rows": 30,
+      "columns": [
+        "window",
+        "drift_weight",
+        "is_drifted"
+      ],
+      "seed": 1545,
+      "fingerprint": "0196202f24f8d406",
+      "stream_design": {
+        "kind": "covariate",
+        "pattern": "gradual",
+        "n_windows": 30,
+        "window_size": 300,
+        "start": 10,
+        "transition": 8
+      }
+    },
+    {
+      "file": "experiments/regression/stream_covariate_repeated.csv",
+      "rows": 9000,
+      "columns": [
+        "window",
+        "temperature_c",
+        "humidity_pct",
+        "hour",
+        "occupancy",
+        "building_type",
+        "day_type",
+        "energy_kwh"
+      ],
+      "seed": 1546,
+      "fingerprint": "1bc6ed2049d38c65",
+      "stream_design": {
+        "kind": "covariate",
+        "pattern": "repeated",
+        "n_windows": 30,
+        "window_size": 300,
+        "start": 10,
+        "period": 5
+      }
+    },
+    {
+      "file": "experiments/regression/stream_covariate_repeated_truth.csv",
+      "rows": 30,
+      "columns": [
+        "window",
+        "drift_weight",
+        "is_drifted"
+      ],
+      "seed": 1546,
+      "fingerprint": "fe8e57e97f3cf1d2",
+      "stream_design": {
+        "kind": "covariate",
+        "pattern": "repeated",
+        "n_windows": 30,
+        "window_size": 300,
+        "start": 10,
+        "period": 5
+      }
+    },
+    {
+      "file": "experiments/regression/stream_concept_sudden.csv",
+      "rows": 9000,
+      "columns": [
+        "window",
+        "temperature_c",
+        "humidity_pct",
+        "hour",
+        "occupancy",
+        "building_type",
+        "day_type",
+        "energy_kwh"
+      ],
+      "seed": 1547,
+      "fingerprint": "b777f65d9bb4236b",
+      "stream_design": {
+        "kind": "concept",
+        "pattern": "sudden",
+        "n_windows": 30,
+        "window_size": 300,
+        "start": 10
+      }
+    },
+    {
+      "file": "experiments/regression/stream_concept_sudden_truth.csv",
+      "rows": 30,
+      "columns": [
+        "window",
+        "drift_weight",
+        "is_drifted"
+      ],
+      "seed": 1547,
+      "fingerprint": "9db6fddeb938eeb7",
+      "stream_design": {
+        "kind": "concept",
+        "pattern": "sudden",
+        "n_windows": 30,
+        "window_size": 300,
+        "start": 10
+      }
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "note": "Baseline model scored on synthetic scenario files to confirm the generator behaves as designed. Synthetic controlled data; not research findings.",
+  "model": "baseline_model.joblib",
+  "metrics": {
+    "reference": {
+      "mae": 10.855578411772886,
+      "rmse": 14.045745870805034,
+      "r2": 0.9132086781927923
+    },
+    "stable": {
+      "mae": 11.249918553499674,
+      "rmse": 14.508854393752143,
+      "r2": 0.9086078143553331
+    },
+    "covariate_drift": {
+      "mae": 16.916248974469134,
+      "rmse": 27.737003433632502,
+      "r2": 0.8657861022921722
+    },
+    "concept_drift": {
+      "mae": 24.707857325514443,
+      "rmse": 31.610752625550923,
+      "r2": 0.670031832478605
+    },
+    "covariate_and_concept_drift": {
+      "mae": 39.64860276545478,
+      "rmse": 64.83100309046675,
+      "r2": 0.6488402615228654
+    }
+  }
+}

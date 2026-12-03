@@ -1,0 +1,153 @@
+{
+  "experiment": "False alarm rate under no drift (synthetic controlled simulation)",
+  "synthetic": true,
+  "created_at": "2026-12-03T11:33:25+00:00",
+  "config": {
+    "alpha": 0.05,
+    "psi_moderate": 0.1,
+    "min_samples": 30,
+    "seed": 7,
+    "repetitions": 300,
+    "sizes": [
+      200,
+      1000,
+      5000
+    ]
+  },
+  "theory": "Without correction, FWER = 1-(1-alpha)^m for m independent tests (m=7: 0.302, m=6: 0.265). Holm keeps FWER <= alpha.",
+  "results": [
+    {
+      "task": "classification",
+      "n_per_dataset": 200,
+      "features": 7,
+      "repetitions": 300,
+      "per_test_false_positive_rate": 0.0362,
+      "fwer_no_correction": 0.2333,
+      "fwer_no_correction_ci95": [
+        0.189,
+        0.2844
+      ],
+      "fwer_holm": 0.0267,
+      "fwer_holm_ci95": [
+        0.0136,
+        0.0517
+      ],
+      "false_drift_decision_rate": 0.0267,
+      "false_drift_decision_ci95": [
+        0.0136,
+        0.0517
+      ]
+    },
+    {
+      "task": "classification",
+      "n_per_dataset": 1000,
+      "features": 7,
+      "repetitions": 300,
+      "per_test_false_positive_rate": 0.0381,
+      "fwer_no_correction": 0.2367,
+      "fwer_no_correction_ci95": [
+        0.1921,
+        0.2879
+      ],
+      "fwer_holm": 0.03,
+      "fwer_holm_ci95": [
+        0.0159,
+        0.056
+      ],
+      "false_drift_decision_rate": 0.0,
+      "false_drift_decision_ci95": [
+        0.0,
+        0.0126
+      ]
+    },
+    {
+      "task": "classification",
+      "n_per_dataset": 5000,
+      "features": 7,
+      "repetitions": 300,
+      "per_test_false_positive_rate": 0.0371,
+      "fwer_no_correction": 0.24,
+      "fwer_no_correction_ci95": [
+        0.1952,
+        0.2914
+      ],
+      "fwer_holm": 0.0567,
+      "fwer_holm_ci95": [
+        0.0357,
+        0.0889
+      ],
+      "false_drift_decision_rate": 0.0,
+      "false_drift_decision_ci95": [
+        0.0,
+        0.0126
+      ]
+    },
+    {
+      "task": "regression",
+      "n_per_dataset": 200,
+      "features": 6,
+      "repetitions": 300,
+      "per_test_false_positive_rate": 0.0261,
+      "fwer_no_correction": 0.1367,
+      "fwer_no_correction_ci95": [
+        0.1024,
+        0.1802
+      ],
+      "fwer_holm": 0.0433,
+      "fwer_holm_ci95": [
+        0.0255,
+        0.0727
+      ],
+      "false_drift_decision_rate": 0.0233,
+      "false_drift_decision_ci95": [
+        0.0113,
+        0.0474
+      ]
+    },
+    {
+      "task": "regression",
+      "n_per_dataset": 1000,
+      "features": 6,
+      "repetitions": 300,
+      "per_test_false_positive_rate": 0.0461,
+      "fwer_no_correction": 0.2333,
+      "fwer_no_correction_ci95": [
+        0.189,
+        0.2844
+      ],
+      "fwer_holm": 0.04,
+      "fwer_holm_ci95": [
+        0.023,
+        0.0686
+      ],
+      "false_drift_decision_rate": 0.0,
+      "false_drift_decision_ci95": [
+        0.0,
+        0.0126
+      ]
+    },
+    {
+      "task": "regression",
+      "n_per_dataset": 5000,
+      "features": 6,
+      "repetitions": 300,
+      "per_test_false_positive_rate": 0.035,
+      "fwer_no_correction": 0.1933,
+      "fwer_no_correction_ci95": [
+        0.1526,
+        0.2418
+      ],
+      "fwer_holm": 0.0433,
+      "fwer_holm_ci95": [
+        0.0255,
+        0.0727
+      ],
+      "false_drift_decision_rate": 0.0,
+      "false_drift_decision_ci95": [
+        0.0,
+        0.0126
+      ]
+    }
+  ],
+  "runtime_seconds": 36.7
+}
